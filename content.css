@@ -1,0 +1,70 @@
+/* ── Time Alert – In-page banner ────────────────────────────────────────────── */
+
+#time-alert-banner {
+  all: initial;
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 2147483647;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #1e1e2e;
+  color: #cdd6f4;
+  border: 1px solid #f38ba8;
+  border-radius: 12px;
+  padding: 14px 16px;
+  max-width: 360px;
+  box-shadow: 0 8px 32px rgba(0,0,0,.45);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 14px;
+  line-height: 1.4;
+  transition: opacity .3s ease, transform .3s ease;
+}
+
+#time-alert-banner.ta-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#time-alert-banner.ta-hidden {
+  opacity: 0;
+  transform: translateY(20px);
+  pointer-events: none;
+}
+
+#time-alert-banner .ta-icon {
+  font-size: 28px;
+  flex-shrink: 0;
+}
+
+#time-alert-banner .ta-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+#time-alert-banner .ta-text strong {
+  color: #f38ba8;
+  font-weight: 600;
+}
+
+#time-alert-banner .ta-text span {
+  color: #a6adc8;
+  font-size: 12px;
+}
+
+#time-alert-banner .ta-close {
+  all: unset;
+  cursor: pointer;
+  font-size: 16px;
+  color: #6c7086;
+  flex-shrink: 0;
+  padding: 2px 4px;
+  border-radius: 4px;
+  transition: color .2s;
+}
+
+#time-alert-banner .ta-close:hover {
+  color: #cdd6f4;
+}

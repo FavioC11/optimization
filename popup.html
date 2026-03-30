@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Time Alert</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">⏰ Time Alert</div>
+    <button id="btn-options" title="Configuración">⚙️</button>
+  </header>
+
+  <!-- Current site card -->
+  <section class="current-card" id="current-card">
+    <div class="current-domain" id="current-domain">—</div>
+    <div class="current-time" id="current-time">0 min</div>
+    <div class="current-limit" id="current-limit"></div>
+    <div class="progress-bar-wrap">
+      <div class="progress-bar" id="progress-bar"></div>
+    </div>
+  </section>
+
+  <!-- Top sites today -->
+  <section class="section">
+    <div class="section-header">
+      <span>Hoy</span>
+      <button id="btn-reset-all" class="link-btn danger">Borrar todo</button>
+    </div>
+    <ul id="site-list" class="site-list">
+      <li class="empty">Cargando…</li>
+    </ul>
+  </section>
+
+  <script src="popup.js"></script>
+</body>
+</html>
